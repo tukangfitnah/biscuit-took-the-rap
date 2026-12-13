@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Write the fridge-light one-liner to the harness output path."""
+# The light keeps the night shift; Biscuit keeps the blame.
 
 import os
 
